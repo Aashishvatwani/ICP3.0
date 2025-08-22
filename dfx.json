@@ -1,0 +1,23 @@
+{
+    "canisters": {
+        "social_media": {
+            "main": "src/my_project_backend/src/lib.rs",
+            "type": "rust",
+            "wasm": "src/my_project_backend/target/wasm32-unknown-unknown/release/social_media.wasm",
+            "candid": "src/my_project_backend/my_project_backend.did",
+            "package": "social_media"
+        },
+        "frontend": {
+            "type": "custom",
+            "candid": "src/my_project_frontend/declarations/frontend.did",
+            "build": "echo 'frontend build handled by npm' > .build",
+            "wasm": ""
+        }
+    },
+    "networks": {
+        "local": {
+            "bind": "127.0.0.1:8000"
+        }
+    },
+    "version": 1
+}
